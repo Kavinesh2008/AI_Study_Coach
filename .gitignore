@@ -1,0 +1,114 @@
+# =========================================================
+# SYLLORA - Python / Flask / AI / ML Project
+# =========================================================
+
+# -------------------------
+# Python Cache
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# -------------------------
+# Environment Variables
+# NEVER upload secrets
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# Operating System
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+logs/
+
+# -------------------------
+# Temporary Files
+# -------------------------
+*.tmp
+*.temp
+*.bak
+
+# -------------------------
+# Flask / Web Application
+# -------------------------
+instance/
+flask_session/
+
+# -------------------------
+# Database
+# -------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# -------------------------
+# User Uploaded Files
+# -------------------------
+uploads/
+user_uploads/
+
+# -------------------------
+# ML Generated Files
+# -------------------------
+ml_models/saved_models/
+ml_models/checkpoints/
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# Python Build Files
+# -------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -------------------------
+# Testing / Coverage
+# -------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# -------------------------
+# Local Configuration
+# -------------------------
+config.local.py
+settings.local.py
+
+# -------------------------
+# Secrets / Credentials
+# -------------------------
+secrets.json
+credentials.json
+service-account.json
